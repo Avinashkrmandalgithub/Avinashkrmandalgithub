@@ -1,5 +1,5 @@
 
-<!-- AVINASH MANDAL | GitHub Profile | Generated 2026-12-24T07:53:10.540Z -->
+<!-- AVINASH MANDAL | GitHub Profile | Generated 2026-12-24T15:09:44.877Z -->
 
 <svg
   xmlns="http://www.w3.org/2000/svg"
@@ -332,235 +332,235 @@
   
         <circle
           class="particle"
-          cx="290"
-          cy="880"
-          r="1.4"
+          cx="56"
+          cy="818"
+          r="0.8"
           fill="#7ee7ff"
           style="
-            --dur:9.4s;
-            --peak:0.41;
-            animation-delay:1.4s;
+            --dur:6.0s;
+            --peak:0.53;
+            animation-delay:0.2s;
           "
         />
       
         <circle
           class="particle"
-          cx="33"
-          cy="367"
-          r="1.5"
+          cx="448"
+          cy="178"
+          r="1.6"
           fill="#e8c8ff"
-          style="
-            --dur:10.2s;
-            --peak:0.26;
-            animation-delay:11.8s;
-          "
-        />
-      
-        <circle
-          class="particle"
-          cx="774"
-          cy="44"
-          r="2.1"
-          fill="#ff88cc"
-          style="
-            --dur:9.2s;
-            --peak:0.41;
-            animation-delay:1.7s;
-          "
-        />
-      
-        <circle
-          class="particle"
-          cx="401"
-          cy="77"
-          r="0.6"
-          fill="#ffffff"
-          style="
-            --dur:6.7s;
-            --peak:0.35;
-            animation-delay:9.4s;
-          "
-        />
-      
-        <circle
-          class="particle"
-          cx="293"
-          cy="408"
-          r="1.2"
-          fill="#7ee7ff"
           style="
             --dur:10.3s;
-            --peak:0.53;
-            animation-delay:7.0s;
+            --peak:0.37;
+            animation-delay:2.5s;
           "
         />
       
         <circle
           class="particle"
-          cx="213"
-          cy="54"
-          r="1.4"
-          fill="#e8c8ff"
-          style="
-            --dur:7.2s;
-            --peak:0.54;
-            animation-delay:8.0s;
-          "
-        />
-      
-        <circle
-          class="particle"
-          cx="97"
-          cy="79"
-          r="2.0"
+          cx="282"
+          cy="600"
+          r="1.9"
           fill="#ff88cc"
           style="
-            --dur:9.4s;
+            --dur:9.5s;
+            --peak:0.25;
+            animation-delay:3.0s;
+          "
+        />
+      
+        <circle
+          class="particle"
+          cx="536"
+          cy="157"
+          r="2.0"
+          fill="#ffffff"
+          style="
+            --dur:5.6s;
+            --peak:0.42;
+            animation-delay:4.7s;
+          "
+        />
+      
+        <circle
+          class="particle"
+          cx="157"
+          cy="1079"
+          r="1.7"
+          fill="#7ee7ff"
+          style="
+            --dur:8.5s;
+            --peak:0.25;
+            animation-delay:11.2s;
+          "
+        />
+      
+        <circle
+          class="particle"
+          cx="795"
+          cy="1001"
+          r="0.8"
+          fill="#e8c8ff"
+          style="
+            --dur:5.7s;
+            --peak:0.47;
+            animation-delay:10.3s;
+          "
+        />
+      
+        <circle
+          class="particle"
+          cx="439"
+          cy="310"
+          r="1.9"
+          fill="#ff88cc"
+          style="
+            --dur:9.6s;
+            --peak:0.49;
+            animation-delay:0.9s;
+          "
+        />
+      
+        <circle
+          class="particle"
+          cx="545"
+          cy="633"
+          r="0.7"
+          fill="#ffffff"
+          style="
+            --dur:5.2s;
+            --peak:0.46;
+            animation-delay:1.0s;
+          "
+        />
+      
+        <circle
+          class="particle"
+          cx="585"
+          cy="477"
+          r="1.8"
+          fill="#7ee7ff"
+          style="
+            --dur:9.9s;
+            --peak:0.51;
+            animation-delay:1.3s;
+          "
+        />
+      
+        <circle
+          class="particle"
+          cx="533"
+          cy="314"
+          r="1.2"
+          fill="#e8c8ff"
+          style="
+            --dur:8.2s;
+            --peak:0.55;
+            animation-delay:2.0s;
+          "
+        />
+      
+        <circle
+          class="particle"
+          cx="598"
+          cy="75"
+          r="0.5"
+          fill="#ff88cc"
+          style="
+            --dur:8.8s;
             --peak:0.31;
+            animation-delay:3.0s;
+          "
+        />
+      
+        <circle
+          class="particle"
+          cx="477"
+          cy="970"
+          r="1.4"
+          fill="#ffffff"
+          style="
+            --dur:9.9s;
+            --peak:0.43;
             animation-delay:7.1s;
           "
         />
       
         <circle
           class="particle"
-          cx="601"
-          cy="777"
-          r="0.6"
-          fill="#ffffff"
-          style="
-            --dur:9.1s;
-            --peak:0.25;
-            animation-delay:3.4s;
-          "
-        />
-      
-        <circle
-          class="particle"
-          cx="672"
-          cy="237"
-          r="0.7"
-          fill="#7ee7ff"
-          style="
-            --dur:5.6s;
-            --peak:0.29;
-            animation-delay:4.9s;
-          "
-        />
-      
-        <circle
-          class="particle"
-          cx="758"
-          cy="740"
-          r="0.9"
-          fill="#e8c8ff"
-          style="
-            --dur:6.2s;
-            --peak:0.36;
-            animation-delay:3.7s;
-          "
-        />
-      
-        <circle
-          class="particle"
-          cx="664"
-          cy="861"
-          r="2.2"
-          fill="#ff88cc"
-          style="
-            --dur:8.4s;
-            --peak:0.53;
-            animation-delay:4.4s;
-          "
-        />
-      
-        <circle
-          class="particle"
-          cx="1"
-          cy="235"
-          r="1.6"
-          fill="#ffffff"
-          style="
-            --dur:6.5s;
-            --peak:0.38;
-            animation-delay:7.8s;
-          "
-        />
-      
-        <circle
-          class="particle"
-          cx="249"
-          cy="979"
-          r="1.6"
-          fill="#7ee7ff"
-          style="
-            --dur:5.9s;
-            --peak:0.39;
-            animation-delay:4.3s;
-          "
-        />
-      
-        <circle
-          class="particle"
-          cx="666"
-          cy="570"
+          cx="162"
+          cy="925"
           r="0.8"
-          fill="#e8c8ff"
+          fill="#7ee7ff"
           style="
             --dur:5.8s;
-            --peak:0.33;
-            animation-delay:11.0s;
+            --peak:0.52;
+            animation-delay:10.6s;
           "
         />
       
         <circle
           class="particle"
-          cx="211"
-          cy="529"
+          cx="533"
+          cy="844"
+          r="0.7"
+          fill="#e8c8ff"
+          style="
+            --dur:7.6s;
+            --peak:0.39;
+            animation-delay:0.3s;
+          "
+        />
+      
+        <circle
+          class="particle"
+          cx="360"
+          cy="240"
           r="1.0"
           fill="#ff88cc"
           style="
-            --dur:8.2s;
-            --peak:0.50;
-            animation-delay:1.9s;
+            --dur:9.0s;
+            --peak:0.36;
+            animation-delay:2.1s;
           "
         />
       
         <circle
           class="particle"
-          cx="129"
-          cy="658"
-          r="1.6"
+          cx="270"
+          cy="828"
+          r="1.0"
           fill="#ffffff"
           style="
-            --dur:10.9s;
-            --peak:0.38;
-            animation-delay:7.5s;
+            --dur:7.7s;
+            --peak:0.51;
+            animation-delay:6.9s;
           "
         />
       
         <circle
           class="particle"
-          cx="641"
-          cy="283"
-          r="1.0"
+          cx="570"
+          cy="328"
+          r="1.4"
           fill="#7ee7ff"
           style="
-            --dur:10.9s;
-            --peak:0.41;
-            animation-delay:7.4s;
+            --dur:6.7s;
+            --peak:0.42;
+            animation-delay:11.9s;
           "
         />
       
         <circle
           class="particle"
-          cx="350"
-          cy="385"
-          r="0.8"
+          cx="775"
+          cy="817"
+          r="1.0"
           fill="#e8c8ff"
           style="
-            --dur:7.1s;
-            --peak:0.54;
-            animation-delay:0.3s;
+            --dur:8.7s;
+            --peak:0.31;
+            animation-delay:8.7s;
           "
         />
       
